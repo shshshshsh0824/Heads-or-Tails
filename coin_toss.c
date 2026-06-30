@@ -18,4 +18,12 @@ int main(){
     }
 }
 printf("Heads %d, Tails %d\n",HeadsCount, TailsCount);
+if (HeadsCount > TailsCount)
+{
+    printf("You won!\n");
+}
+else if (TailsCount > HeadsCount)
+{
+    printf("You lost!\n");
+}
 }
